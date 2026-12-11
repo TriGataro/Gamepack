@@ -1,0 +1,52 @@
+/* Definición de temas de color para mejorar la legibilidad */
+:root,
+[data-theme="dark"] {
+    --bg-primary: #090b14;
+    --bg-secondary: rgba(20, 24, 44, 0.86);
+    --bg-card: rgba(29, 34, 62, 0.88);
+    --text-primary: #f3f5ff;
+    --text-secondary: #b8c2eb;
+    --accent-primary: #9d4edd;
+    --accent-secondary: #00f5d4;
+    --accent-tertiary: #3a86ff;
+    --accent-glow: rgba(157, 78, 221, 0.45);
+    --border-color: rgba(157, 78, 221, 0.38);
+    --btn-text: #ffffff;
+    --shadow-color: rgba(0, 0, 0, 0.58);
+    --grid-line: rgba(157, 78, 221, 0.11);
+    --orb-opacity: 0.42;
+}
+
+[data-theme="light"] {
+    --bg-primary: #eef2ff;
+    --bg-secondary: rgba(255, 255, 255, 0.88);
+    --bg-card: rgba(255, 255, 255, 0.92);
+    --text-primary: #1a1d2e;
+    --text-secondary: #4a5270;
+    --accent-primary: #6c2bd9;
+    --accent-secondary: #0284c7;
+    --accent-tertiary: #4f46e5;
+    --accent-glow: rgba(108, 43, 217, 0.25);
+    --border-color: #cbd5e1;
+    --btn-text: #ffffff;
+    --shadow-color: rgba(26, 29, 46, 0.12);
+    --grid-line: rgba(108, 43, 217, 0.08);
+    --orb-opacity: 0.34;
+}
+
+[data-theme="sepia"] {
+    --bg-primary: #f4ecda;
+    --bg-secondary: rgba(235, 223, 196, 0.9);
+    --bg-card: rgba(252, 248, 238, 0.92);
+    --text-primary: #3b2f23;
+    --text-secondary: #685644;
+    --accent-primary: #9c4221;
+    --accent-secondary: #b7791f;
+    --accent-tertiary: #2b6cb0;
+    --accent-glow: rgba(156, 66, 33, 0.25);
+    --border-color: #d6c7a9;
+    --btn-text: #ffffff;
+    --shadow-color: rgba(59, 47, 35, 0.14);
+    --grid-line: rgba(156, 66, 33, 0.09);
+    --orb-opacity: 0.32;
+}

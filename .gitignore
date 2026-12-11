@@ -1,0 +1,6 @@
+# Ignorar archivos y carpetas ocultas
+.*
+!.gitignore
+
+# Ignorar carpeta de agentes explícitamente
+.agents/
