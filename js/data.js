@@ -34,7 +34,14 @@ const PROJECTS = [
         id: 5,
         name: "Gemas Infinitas",
         description: "Puzzle en el que combinas y eliminas joyas.",
-        link: "https://trigataro.github.io/GemasInfinitas/",
+        link: "https://trigataro.github.io/GemasInfinitas",
+        visible: true
+    },
+    {
+        id: 6,
+        name: "Neón Runner",
+        description: "Juego de plataforma y velocidad.",
+        link: "https://trigataro.github.io/GameRunner",
         visible: true
     }
 ];
