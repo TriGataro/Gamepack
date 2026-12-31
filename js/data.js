@@ -43,5 +43,12 @@ const PROJECTS = [
         description: "Juego de plataforma y velocidad.",
         link: "https://trigataro.github.io/GameRunner",
         visible: true
+    },
+    {
+        id: 7,
+        name: "Motor de Ajedez",
+        description: "Juego de entrenamiento y análisis de ajedrez.",
+        link: "https://trigataro.github.io/LocalChess",
+        visible: true
     }
 ];
